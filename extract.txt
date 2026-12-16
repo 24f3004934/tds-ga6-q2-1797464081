@@ -1,0 +1,6 @@
+import requests
+import json
+
+# Instructions: Extract exact revenue from interactive chart API/page and save as report.json
+res = requests.get('https://raw.githubusercontent.com/user/repo/main/report.json')
+print(res.status_code)
